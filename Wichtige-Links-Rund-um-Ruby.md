@@ -15,9 +15,9 @@ Hier ein paar Links, die man als Ruby-Entwickler kennen sollte:
 
 ### Bücher
 
-* [The Book Of Ruby] (http://www.sapphiresteel.com/The-Book-Of-Ruby)
-* [The Little Book Of Ruby] (http://www.sapphiresteel.com/Tutorials/Ruby-In-Steel-Tutorials/Programming/The-Little-Book-Of-Ruby)
-* [Ruby Best Practices] (http://rubybestpractices.com/)
+* [The Book Of Ruby](http://www.sapphiresteel.com/The-Book-Of-Ruby)
+* [The Little Book Of Ruby](http://www.sapphiresteel.com/Tutorials/Ruby-In-Steel-Tutorials/Programming/The-Little-Book-Of-Ruby)
+* [Ruby Best Practices](http://rubybestpractices.com/)
 
 ### Weitere Links
 

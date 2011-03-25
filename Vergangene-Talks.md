@@ -1,5 +1,9 @@
 # Liste der gehaltenen Talks
 
+## 20.04.2011
+
+* ??
+
 ## 24.03.2011
 
 * [[JRuby on Rails|https://github.com/RuRUG/main/tree/master/talks/2011-03-23/jruby-on-rails]] - Jan Lühr

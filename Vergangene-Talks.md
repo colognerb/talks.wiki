@@ -2,7 +2,8 @@
 
 ## 18.05.2011
 
-* ??
+Ausflug zum [[Labor|http://www.das-labor.org/]] in Bochum zur [[Bochumer Ruby Usergroup|http://das-labor.org/wiki/Ruby-Abend]] mit dem Vortag "Test driven development" von Jakob Holderbaum und
+anschließendem Grillen :) .
 
 ## 20.04.2011
 

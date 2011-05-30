@@ -2,7 +2,7 @@
 * [[Christian Aust|http://software-consultant.net]] Rails Freelancer mit freien Mitarbeitern - Verstärkungsbedarf!
 * [[Galaxy Cats IT Consulting GmbH|http://www.galaxycats.com/]]
 * [[innoQ|http://railsconsulting.de]]
-* [[Railslove|http://www.railslove.com]]
-* [[TVRL GmbH|http://www.tvrl.net/]]. Steckt hinter [[Putpat.tv|http://www.putpat.tv]] - Musikfernsehen für's Web.
 * [[pkw.de|http://www.pkw.de]]: [[caroo.de|http://cms.pkw.de/unternehmen]]
+* [[Railslove|http://www.railslove.com]]
 * [[Simfy|http://corporate.simfy.com/de/impressum/]]
+* [[TVRL GmbH|http://www.tvrl.net/]]. Steckt hinter [[Putpat.tv|http://www.putpat.tv]] - Musikfernsehen für's Web.

@@ -1,5 +1,9 @@
 # Liste der gehaltenen Talks
 
+## 22.06.2011
+
+* ??
+
 ## 18.05.2011
 
 Ausflug zum [[Labor|http://www.das-labor.org/]] in Bochum zur [[Bochumer Ruby Usergroup|http://das-labor.org/wiki/Ruby-Abend]] mit dem Vortag "Test driven development" von Jakob Holderbaum und

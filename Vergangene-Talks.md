@@ -3,6 +3,8 @@
 ## 22.06.2011
 
 * OpenSSL und Zertifikate (Jan)
+ * Freifunk-KBU CA: https://github.com/yanosz/ff-serv
+ * QuickCert (weitere Ruby-CA): http://seattlerb.rubyforge.org/quick_cert/QuickCert.html
 * Radiant (Christian)
 * Route (Pedro, Payango) 
 

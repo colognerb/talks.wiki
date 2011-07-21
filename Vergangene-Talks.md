@@ -1,5 +1,10 @@
 # Liste der gehaltenen Talks
 
+## 21.07.2011
+
+* Spree E-Commerce (Dominik): https://github.com/RuRUG/main/blob/master/talks/2011-07-20/Spree.pdf
+* Refinery CMS (Dominik): https://github.com/RuRUG/main/blob/master/talks/2011-07-20/Refinery.pdf
+
 ## 22.06.2011
 
 * OpenSSL und Zertifikate (Jan)

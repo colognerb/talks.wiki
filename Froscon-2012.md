@@ -41,6 +41,10 @@ Wenn ihr Ideen habt, was man an dem Tag so zeigen könnte, tragt es einfach hier
 * Codeschool
 * Hacker's Persuit
 
+# Standplan
+
+![Standplan](https://dl.dropbox.com/u/2088244/standplan.jpg)
+
 # Weiteres
 
 Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte hier ein:

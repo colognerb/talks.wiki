@@ -30,3 +30,12 @@ Aufbau des Standes:
 # Hardware
 
 Wir brauchen für den Stand ein paar Laptops. Wenn Ihr welche entbehren könnt, tragt die hier ein. Danke!
+
+# Projekte etc.
+
+Wenn ihr Ideen habt, was man an dem Tag so zeigen könnte, tragt es einfach hier ein :)
+
+* TryRuby.org
+* Ruby Monk
+* Codeschool
+* Hacker's Persuit

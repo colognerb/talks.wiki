@@ -39,3 +39,9 @@ Wenn ihr Ideen habt, was man an dem Tag so zeigen könnte, tragt es einfach hier
 * Ruby Monk
 * Codeschool
 * Hacker's Persuit
+
+# Weiteres
+
+Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte hier ein:
+
+* Lucas bringt unser Cologne.rb Poster mit

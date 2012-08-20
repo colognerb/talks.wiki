@@ -2,14 +2,14 @@
 
 Es werden pro Tag mindestens 3 Personen gebraucht. Tragt euch ein für die Tage, an denen Ihr mithelfen wollt!
 
-| Person | Samstag | Sonntag |
-| :----- | :------ | :------ |
+| Person        | Samstag    | Sonntag    |
+| :-----        | :------    | :------    |
 | Tobias Eilert | | |
-| Bodo Tasche | | |
+| Bodo Tasche   | Ganzer Tag | Ganzer Tag | 
 | Klaus Zanders | | |
-| Dennis Hall | | |
-| Jakob Hilden | | |
-| Lucas Dohmen | Ganzer Tag | Ganzer Tag |
+| Dennis Hall   | | |
+| Jakob Hilden  | | |
+| Lucas Dohmen  | Ganzer Tag | Ganzer Tag |
 
 ## Samstag
 
@@ -19,6 +19,7 @@ Aufbau des Standes:
 * Eröffnung: 8:30 am
 * Es sollten zumindest 2 Leute gegen 8:30 da sein, denke ich ;) Bei wem klappt das?
   * Lucas
+  * Bodo
 * Wer kann wen am Samstag mitnehmen?
   * Lucas (Auto), 3-4 Leute, Abfahrt früh morgens von Weiden, Rückfahrt gegen 19/20 Uhr nach Weiden
 

@@ -20,7 +20,7 @@ Aufbau des Standes:
 * Es sollten zumindest 2 Leute gegen 8:30 da sein, denke ich ;) Bei wem klappt das?
   * Lucas
 * Wer kann wen am Samstag mitnehmen?
-  * Lucas (Auto), 3-4 Leute, Abfahrt früh morgens, Rückfahrt gegen 19/20 Uhr, von Weiden
+  * Lucas (Auto), 3-4 Leute, Abfahrt früh morgens von Weiden, Rückfahrt gegen 19/20 Uhr nach Weiden
 
 ## Sonntag
 

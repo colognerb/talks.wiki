@@ -6,7 +6,7 @@ Es werden pro Tag mindestens 3 Personen gebraucht. Tragt euch ein für die Tage,
 | :-----        | :------    | :------    |
 | Tobias Eilert | | |
 | Bodo Tasche   | Ganzer Tag | Ganzer Tag | 
-| Klaus Zanders | | |
+| Klaus Zanders | Ganzer Tag | Ganzer Tag |
 | Dennis Hall   | | |
 | Jakob Hilden  | | |
 | Lucas Dohmen  | Ganzer Tag | Ganzer Tag |
@@ -22,11 +22,13 @@ Aufbau des Standes:
   * Bodo
 * Wer kann wen am Samstag mitnehmen?
   * Lucas (Auto), 3-4 Leute, Abfahrt früh morgens von Weiden, Rückfahrt gegen 19/20 Uhr nach Weiden
+  * Klaus (Auto), 3-4 Leute, Abfahrt nach Absprache von Holweide :D
 
 ## Sonntag
 
 * Eröffnung: 9:00 am
 * Wer kann am Sonntag jemanden mitnehmen?
+  * Klaus (wie oben)
 
 # Hardware
 

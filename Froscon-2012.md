@@ -1,11 +1,32 @@
 # Personen
 
-Es werden pro Tag x Personen gebraucht. Tragt euch ein für die Tage, an denen Ihr mithelfen wollt!
+Es werden pro Tag mindestens 3 Personen gebraucht. Tragt euch ein für die Tage, an denen Ihr mithelfen wollt!
+
+| Person | Samstag | Sonntag |
+| :----- | :------ | :------ |
+| Tobias Eilert | | |
+| Bodo Tasche | | |
+| Klaus Zanders | | |
+| Dennis Hall | | |
+| Jakob Hilden | | |
+| Lucas Dohmen | Ganzer Tag | Ganzer Tag |
 
 ## Samstag
 
+Aufbau des Standes:
+> You can prepare your booth from 5 p.m. on Friday and 7 a.m. on Saturday.
+
+* Eröffnung: 8:30 am
+* Es sollten zumindest 2 Leute gegen 8:30 da sein, denke ich ;) Bei wem klappt das?
+  * Lucas
+* Wer kann wen am Samstag mitnehmen?
+  * Lucas (Auto), 3-4 Leute, Abfahrt früh morgens, Rückfahrt gegen 19/20 Uhr, von Weiden
+
 ## Sonntag
+
+* Eröffnung: 9:00 am
+* Wer kann am Sonntag jemanden mitnehmen?
 
 # Hardware
 
-Wir brauchen für den Stand x Laptops. Wenn Ihr welche entbehren könnt, tragt die hier ein. Danke!
+Wir brauchen für den Stand ein paar Laptops. Wenn Ihr welche entbehren könnt, tragt die hier ein. Danke!

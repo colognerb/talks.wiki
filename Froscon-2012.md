@@ -4,7 +4,7 @@ Es werden pro Tag mindestens 3 Personen gebraucht. Tragt euch ein für die Tage,
 
 | Person        | Samstag    | Sonntag    |
 | :-----        | :------    | :------    |
-| Tobias Eilert | | |
+| Tobias Eilert | Ganzer Tag | Ganzer Tag |
 | Bodo Tasche   | Ganzer Tag | Ganzer Tag | 
 | Klaus Zanders | Ganzer Tag | Ganzer Tag |
 | Dennis Hall   | | |
@@ -20,6 +20,7 @@ Aufbau des Standes:
 * Es sollten zumindest 2 Leute gegen 8:30 da sein, denke ich ;) Bei wem klappt das?
   * Lucas
   * Bodo
+  * Tobi
 * Wer kann wen am Samstag mitnehmen?
   * Lucas (Auto), 3-4 Leute, Abfahrt früh morgens von Weiden, Rückfahrt gegen 19/20 Uhr nach Weiden
   * Klaus (Auto), 3-4 Leute, Abfahrt nach Absprache von Holweide :D

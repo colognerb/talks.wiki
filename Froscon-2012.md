@@ -22,7 +22,7 @@ Aufbau des Standes:
   * Bodo
   * Tobi
 * Wer kann wen am Samstag mitnehmen?
-  * Lucas (Auto), 3-4 Leute, Abfahrt früh morgens von Weiden, Rückfahrt gegen 19/20 Uhr nach Weiden
+  * Lucas (Auto), 3-4 Leute, Abfahrt früh morgens von Weiden, Rückfahrt gegen 19/20 Uhr nach Weiden – nimmt Tobi mit.
   * Klaus (Auto), 3-4 Leute, Abfahrt nach Absprache von Holweide :D
 
 ## Sonntag

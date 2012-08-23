@@ -7,8 +7,8 @@ Es werden pro Tag mindestens 3 Personen gebraucht. Tragt euch ein für die Tage,
 | Tobias Eilert | Ganzer Tag | Ganzer Tag |
 | Bodo Tasche   | Ganzer Tag | Ganzer Tag | 
 | Klaus Zanders | Ganzer Tag | Ganzer Tag |
-| Dennis Hall   | | |
-| Jakob Hilden  | | |
+| Dennis Hall   |  |  |
+| Jakob Hilden  | ab ~10:30 bis Ende | weiß noch nicht |
 | Lucas Dohmen  | Ganzer Tag | Ganzer Tag |
 
 ## Samstag
@@ -37,6 +37,7 @@ Wir brauchen für den Stand ein paar Laptops. Wenn Ihr welche entbehren könnt, 
 
 * **Tobi:** Ein MacBook
 * **Jan Lühr:** Hinterlegt für uns zwei Ubuntu Kisten
+* **Jakob:** mein Ubuntu Laptop & evtl. ein MacBook von Railslove
 
 # Projekte etc.
 

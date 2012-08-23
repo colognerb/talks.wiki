@@ -35,6 +35,9 @@ Aufbau des Standes:
 
 Wir brauchen für den Stand ein paar Laptops. Wenn Ihr welche entbehren könnt, tragt die hier ein. Danke!
 
+* **Tobi:** Ein MacBook
+* **Jan Lühr:** Hinterlegt für uns zwei Ubuntu Kisten
+
 # Projekte etc.
 
 Wenn ihr Ideen habt, was man an dem Tag so zeigen könnte, tragt es einfach hier ein :)

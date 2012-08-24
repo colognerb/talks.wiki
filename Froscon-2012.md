@@ -7,7 +7,7 @@ Es werden pro Tag mindestens 3 Personen gebraucht. Tragt euch ein für die Tage,
 | Tobias Eilert | Ganzer Tag | Ganzer Tag |
 | Bodo Tasche   | Ganzer Tag | Ganzer Tag | 
 | Klaus Zanders | Ganzer Tag | Ganzer Tag |
-| Dennis Hall   |  |  |
+| Dennis Hall   | ab ~09:30 bis Ende | weiß noch nicht |
 | Jakob Hilden  | ab ~10:30 bis Ende | weiß noch nicht |
 | Lucas Dohmen  | Ganzer Tag | Ganzer Tag |
 
@@ -47,6 +47,7 @@ Wenn ihr Ideen habt, was man an dem Tag so zeigen könnte, tragt es einfach hier
 * Ruby Monk
 * Codeschool
 * Hacker's Persuit
+* [Ruby Koans](http://rubykoans.com/)
 
 # Standplan
 

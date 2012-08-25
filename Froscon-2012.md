@@ -58,3 +58,10 @@ Wenn ihr Ideen habt, was man an dem Tag so zeigen könnte, tragt es einfach hier
 Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte hier ein:
 
 * Lucas bringt unser Cologne.rb Poster mit
+
+# Ideen für's nächste mal
+
+* Flyer: Ein paar Infos über Ruby. Infos über Anfängerressourcen, Buchvorschlag zB.
+* Großer Bildschirm auf dem was passiert, um Leute anzulocken
+* Gummibärchen etc. für die Leute, die vorbeilaufen oder die Challenge beenden
+* Infos zu Cologne.rb, Railsgirls, Nerdhub.de etc. – auch zum mitnehmen. Sticker?

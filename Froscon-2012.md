@@ -68,3 +68,4 @@ Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte 
 * Große Info-Texte mit "Kölner Ruby Group", damit jeder sieht was sache ist.
 * Mehr T-Shirts ist mehr! Amazing T-Shirt is amazing!
 * Vorträge/Workshops?
+* VNC um Leute bei TryRuby über die schulter schauen zu können ?

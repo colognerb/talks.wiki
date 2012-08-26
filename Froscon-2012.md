@@ -67,3 +67,4 @@ Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte 
 * Infos zu Cologne.rb, Railsgirls, Nerdhub.de etc. – auch zum mitnehmen. Sticker?
 * Große Info-Texte mit "Kölner Ruby Group", damit jeder sieht was sache ist.
 * Mehr T-Shirts ist mehr!
+* Vorträge/Workshops?

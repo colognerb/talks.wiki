@@ -59,6 +59,10 @@ Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte 
 
 * Lucas bringt unser Cologne.rb Poster mit
 
+
+***
+
+
 # Ideen für's nächste mal
 
 * Flyer: Ein paar Infos über Ruby. Infos über Anfängerressourcen, Buchvorschlag zB.
@@ -70,3 +74,4 @@ Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte 
 * Vorträge/Workshops?
 * VNC um Leute bei TryRuby über die schulter schauen zu können ?
 * Switch und Mehrfachstecker
+* Kasten Kölsch mit selbstgedruckten Kölsch.rb Etiketten.  Jeder der mindestens 10 Minuten Ruby ausprobiert kriegt ein Kölsch.rb :)

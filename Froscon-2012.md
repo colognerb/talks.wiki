@@ -69,3 +69,4 @@ Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte 
 * Mehr T-Shirts ist mehr! Amazing T-Shirt is amazing!
 * Vorträge/Workshops?
 * VNC um Leute bei TryRuby über die schulter schauen zu können ?
+* Switch und Mehrfachstecker

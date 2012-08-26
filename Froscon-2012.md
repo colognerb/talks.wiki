@@ -5,10 +5,10 @@ Es werden pro Tag mindestens 3 Personen gebraucht. Tragt euch ein für die Tage,
 | Person        | Samstag    | Sonntag    |
 | :-----        | :------    | :------    |
 | Tobias Eilert | Ganzer Tag | Ganzer Tag |
-| Bodo Tasche   | Ganzer Tag | Ganzer Tag | 
-| Klaus Zanders | Ganzer Tag | Ganzer Tag |
-| Dennis Hall   | ab ~09:30 bis Ende | weiß noch nicht |
-| Jakob Hilden  | ab ~10:30 bis Ende | weiß noch nicht |
+| Bodo Tasche   | Nope       | Ganzer Tag | 
+| Klaus Zanders | Ganzer Tag | Nope       |
+| Dennis Hall   | ab ~09:30 bis Ende | Nope |
+| Jakob Hilden  | ab ~10:30 bis Ende | Nope |
 | Lucas Dohmen  | Ganzer Tag | Ganzer Tag |
 
 ## Samstag

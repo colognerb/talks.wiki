@@ -66,5 +66,5 @@ Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte 
 * Gummibärchen etc. für die Leute, die vorbeilaufen oder die Challenge beenden
 * Infos zu Cologne.rb, Railsgirls, Nerdhub.de etc. – auch zum mitnehmen. Sticker?
 * Große Info-Texte mit "Kölner Ruby Group", damit jeder sieht was sache ist.
-* Mehr T-Shirts ist mehr!
+* Mehr T-Shirts ist mehr! Amazing T-Shirt is amazing!
 * Vorträge/Workshops?

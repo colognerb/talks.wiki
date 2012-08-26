@@ -65,3 +65,4 @@ Wenn noch weitere Sachen mitgebracht werden / benötigt werden, tragt sie bitte 
 * Großer Bildschirm auf dem was passiert, um Leute anzulocken
 * Gummibärchen etc. für die Leute, die vorbeilaufen oder die Challenge beenden
 * Infos zu Cologne.rb, Railsgirls, Nerdhub.de etc. – auch zum mitnehmen. Sticker?
+* Große Info-Texte mit "Kölner Ruby Group", damit jeder sieht was sache ist.

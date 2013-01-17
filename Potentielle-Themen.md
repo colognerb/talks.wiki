@@ -1,6 +1,7 @@
 Potentielle Themen für zukünftige Meetups
 
 * devise + authorisierung(z.B: mit cancan, ...)
+  * Interessenten: [Timo][]
 * production deployments (CHEF)
 * stacks (37 Signals vs. "Prime" vs. ...)
 * sinatra (warum?, wieso?)
@@ -14,10 +15,11 @@ Potentielle Themen für zukünftige Meetups
 * advanced asset pipeline / sprockets
 * Rails 4
 * Rack middleware(s)
-  * Interessenten: [Felix][]
+  * Interessenten: [Felix][], [Timo][]
 * ruhoh -> Piru
 * static page publishing (Middleman, ...)
-* Bundler, Gem erstellen(!!!) -> Timo
+* Bundler, Gem erstellen(!!!)
+  * [Timo][]
 * fpm (rpm gem) -> [bascht][]
 * rspec (beginner, )  -> Railslove?
 * rspec vs. minitest (uncovering the myths)
@@ -37,3 +39,4 @@ Potentielle Themen für zukünftige Meetups
 [Klaus]: /klaustopher
 [Tobi]: /EinLama
 [Bascht]: /bascht
+[Timo]: /timo

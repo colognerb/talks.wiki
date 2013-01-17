@@ -8,7 +8,7 @@ Potentielle Themen für zukünftige Meetups
   * [Felix][]
   * Wahrscheinlich März-Meetup
 * Security: Entwicklerfehler finden
-* funktionale programmierung (-> destroyallsoftware, confreaks)  -> Lucas
+* Funktionale Programmierung für Ruby Entwickler ([Lucas](https://github.com/moonglum), Februar oder März)
 * monolithische anwendung vs. UNIX/SOA
   * [Klaus][], [Tobi][]
 * advanced asset pipeline / sprockets

@@ -9,7 +9,8 @@ Potentielle Themen für zukünftige Meetups
   * Wahrscheinlich März-Meetup
 * Security: Entwicklerfehler finden
 * funktionale programmierung (-> destroyallsoftware, confreaks)  -> Lucas
-* monolithische anwendung vs. UNIX/SOA -> Klaus/Tobi
+* monolithische anwendung vs. UNIX/SOA
+  * [Klaus][], [Tobi][]
 * advanced asset pipeline / sprockets
 * Rails 4
 * Rack middleware(s)
@@ -17,7 +18,7 @@ Potentielle Themen für zukünftige Meetups
 * ruhoh -> Piru
 * static page publishing (Middleman, ...)
 * Bundler, Gem erstellen(!!!) -> Timo
-* fpm (rpm gem) -> Bascht
+* fpm (rpm gem) -> [bascht][]
 * rspec (beginner, )  -> Railslove?
 * rspec vs. minitest (uncovering the myths)
 * fixtures vs. factories
@@ -29,3 +30,6 @@ Potentielle Themen für zukünftige Meetups
 * jruby
 
 [Felix]: /thegcat
+[Klaus]: /klaustopher
+[Tobi]: /EinLama
+[Bascht]: /bascht

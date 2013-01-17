@@ -10,7 +10,6 @@ Potentielle Themen für zukünftige Meetups
 * Security: Entwicklerfehler finden
 * funktionale programmierung (-> destroyallsoftware, confreaks)  -> Lucas
 * monolithische anwendung vs. UNIX/SOA -> Klaus/Tobi
-* winnie poo -> Felix
 * advanced asset pipeline / sprockets
 * Rails 4
 * Rack middleware(s)

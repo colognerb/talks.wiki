@@ -4,7 +4,10 @@ Potentielle Themen für zukünftige Meetups
 * production deployments (CHEF)
 * stacks (37 Signals vs. "Prime" vs. ...)
 * sinatra (warum?, wieso?)
-* security (letzte lücken + entwicklerfehler finden) -> Felix
+* Security: Was kann im Web passieren, Analyse verschiedener Rails Security Fixes
+  * [Felix](https://github.com/thegcat)
+  * Wahrscheinlich März-Meetup
+* Security: Entwicklerfehler finden
 * funktionale programmierung (-> destroyallsoftware, confreaks)  -> Lucas
 * monolithische anwendung vs. UNIX/SOA -> Klaus/Tobi
 * winnie poo -> Felix

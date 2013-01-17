@@ -5,7 +5,7 @@ Potentielle Themen für zukünftige Meetups
 * stacks (37 Signals vs. "Prime" vs. ...)
 * sinatra (warum?, wieso?)
 * Security: Was kann im Web passieren, Analyse verschiedener Rails Security Fixes
-  * [Felix](https://github.com/thegcat)
+  * [Felix][]
   * Wahrscheinlich März-Meetup
 * Security: Entwicklerfehler finden
 * funktionale programmierung (-> destroyallsoftware, confreaks)  -> Lucas
@@ -13,6 +13,7 @@ Potentielle Themen für zukünftige Meetups
 * advanced asset pipeline / sprockets
 * Rails 4
 * Rack middleware(s)
+  * Interessenten: [Felix][]
 * ruhoh -> Piru
 * static page publishing (Middleman, ...)
 * Bundler, Gem erstellen(!!!) -> Timo
@@ -21,7 +22,10 @@ Potentielle Themen für zukünftige Meetups
 * rspec vs. minitest (uncovering the myths)
 * fixtures vs. factories
 * Travis/CI/Jenkins/Praktikanten
+  * Interessenten : [Felix][] (CI generell und Travis)
 * best practices:  rails api / app backend
 * herangehensweise ans testen
 * überblick testing libs
 * jruby
+
+[Felix]: /thegcat

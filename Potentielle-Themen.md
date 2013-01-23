@@ -37,7 +37,7 @@ Dies ist eine Sammlung von potentielle Themen für Talks bei zukünftige Meetups
 
 * fpm (rpm gem) -> [bascht][]
 
-* ruhoh -> Piru
+* [ruhoh](http://ruhoh.com/) -> Piru
 
 ## Weitere Themen
 

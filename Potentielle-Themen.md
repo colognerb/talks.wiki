@@ -37,7 +37,7 @@ Dies ist eine Sammlung von potentielle Themen für Talks bei zukünftige Meetups
 
 * fpm (rpm gem) -> [bascht][]
 
-* [ruhoh](http://ruhoh.com/) -> Piru
+* [ruhoh](http://ruhoh.com/) -> [Piru][]
 
 ## Weitere Themen
 
@@ -64,3 +64,4 @@ Dies ist eine Sammlung von potentielle Themen für Talks bei zukünftige Meetups
 [Tobi]: /EinLama
 [Bascht]: /bascht
 [Timo]: /timo
+[Piru]: /Fryie

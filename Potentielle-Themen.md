@@ -1,4 +1,4 @@
-Dies ist eine Sammlung von potentielle Themen für Talks bei zukünftige Meetups.
+Dies ist eine Sammlung von potentiellen Themen für Talks bei zukünftige Meetups.
 
 ## Nächste Termine
 

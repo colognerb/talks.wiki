@@ -54,8 +54,6 @@ Dies ist eine Sammlung von potentiellen Themen für Talks bei zukünftige Meetup
 * herangehensweise ans testen
 * überblick testing libs
 * jruby
-* Ruby Interpreter, was gibt's da draußen alles? (MRI, Rubinius, JRuby,
-  Maglev, IronRuby, MacRuby, mRuby, RubyJS, HotRuby, XRuby, …)
 * Ruby und die GIL
 * JIT Compiler (Rubinius, evtl. tracing JIT (PyPy))
 

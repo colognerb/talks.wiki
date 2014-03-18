@@ -24,9 +24,6 @@ Dies ist eine Sammlung von potentiellen Themen für Talks bei zukünftige Meetup
 * devise + authorisierung(z.B: mit cancan, ...)
   * Interessenten: [Timo][]
 
-* monolithische anwendung vs. UNIX/SOA
-  * [Klaus][], [Tobi][]
-
 * Rack middleware(s)
   * Interessenten: [Felix][], [Timo][]
 

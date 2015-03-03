@@ -1,5 +1,7 @@
 ## S-Bahn bis Langenfeld
 
+Wir sollten guckn, dass wir uns möglichst alle auf **eine** S-Bahn einigen.  Nämlich diese hier!
+
 Mi, 18.03.15
 S6
 S-Bahn Richtung: Essen Hbf

@@ -17,8 +17,13 @@ Langenfeld(Rhld)        an 18:45   3
 
 ## Sammeltaxi von Langenfeld zu innoQ
 
-Fahrzeit ca. 10 Minuten.  Abfahrt ~18:50
+Fahrzeit ca. 10 Minuten.
 
+Abfahrt ~18:50
+
+Taxi-Unternehmen:  http://www.taxiruf-66666.de/  (hat eine schnelle Google Suche ergeben)
+
+Mitfahrer:
 * Jakob
 * ...
 

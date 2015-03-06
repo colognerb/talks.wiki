@@ -18,14 +18,8 @@ Dies ist eine Sammlung von potentiellen Themen für Talks bei zukünftige Meetup
 
 ## Themen mit potentiell Vortragenden
 
-* Ruby GC und Passenger Tricks
-  * [Timo]
-
-* devise + authorisierung(z.B: mit cancan, ...)
-  * Interessenten: [Timo][]
-
 * Rack middleware(s)
-  * Interessenten: [Felix][], [Timo][]
+  * Interessenten: [Felix][]
 
 * Bundler, Gem erstellen(!!!)
   * [Timo][]
@@ -61,5 +55,5 @@ Dies ist eine Sammlung von potentiellen Themen für Talks bei zukünftige Meetup
 [Klaus]: /klaustopher
 [Tobi]: /EinLama
 [Bascht]: /bascht
-[Timo]: /timo
+[Timo]: /timoschilling
 [Piru]: /Fryie

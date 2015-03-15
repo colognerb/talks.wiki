@@ -27,6 +27,8 @@ Mitfahrer:
 * Jakob
 * Christian
 * Klaus
+* Lucas
+* Ute
 * ...
 
 Tragt euch hier ein, dann werde ich versuchen, dass genug Taxis vor Ort sind.

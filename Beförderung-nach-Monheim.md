@@ -41,7 +41,7 @@ Tragt euch hier ein, dann werde ich versuchen, dass genug Taxis vor Ort sind.
 Wer fährt mit dem Auto?, von wo?, wann? und könnte wieviel Leute mitnehmen?
 
 * [Timo](https://twitter.com/captainhagbard) kann 3 Leute am Bf Langenfeld einsammeln und mit zu innoQ hin und zurück zum Bf Langenfeld nehmen.
-* [Roman](https://twitter.com/rstrangh) fährt mit dem Auto zurück nach Köln (Mülheim) und könnte drei Personen mitnehmen. Da würde Jakob gerne mitfahren.
+* [Roman](https://twitter.com/rstrangh) fährt mit dem Auto zurück nach Köln (Mülheim) und könnte drei Personen mitnehmen. Da würden Jakob und Christian gerne mitfahren.
 
 ## Weitere Beförderungsoptionen
 
